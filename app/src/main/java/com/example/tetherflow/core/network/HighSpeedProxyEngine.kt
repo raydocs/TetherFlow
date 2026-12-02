@@ -565,7 +565,9 @@ class HighSpeedProxyEngine(
                     shExpMatch(h, "*.epicgames.com") ||
                     shExpMatch(h, "*.githubusercontent.com") ||
                     shExpMatch(h, "*.fast.com") ||
-                    shExpMatch(h, "*.speedtest.net") ||
+                    shExpMatch(h, "*speedtest*") ||
+                    shExpMatch(h, "*ooklaserver*") ||
+                    shExpMatch(h, "*ookla*") ||
                     shExpMatch(h, "*.windowsupdate.com") ||
                     shExpMatch(h, "*.1drv.ms") ||
                     shExpMatch(u, "*/download/*") ||
